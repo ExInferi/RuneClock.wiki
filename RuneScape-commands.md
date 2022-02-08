@@ -45,7 +45,7 @@ Get current RuneScape game time.
 ## Setrsn
 `setrsn | rsn [rsn]`  
 
-Sets your Runescape 3 RSN. This eliminates the need to fill in a RSN at any other command,  
+Sets your Runescape 3 RSN. This eliminates the need to fill in a RSN at any other command,
 whenever you want to use this command on yourself.
 
 ## Stats
@@ -105,7 +105,7 @@ Get top 5 hot posts from /r/runescape.
 ## Set07rsn
 `set07rsn | 07rsn [rsn]`  
 
-Sets your OSRS RSN. This eliminates the need to fill in a OSRS RSN at any other command,  
+Sets your OSRS RSN. This eliminates the need to fill in a OSRS RSN at any other command,
 whenever you want to use this command on yourself.
 
 ## 07stats
