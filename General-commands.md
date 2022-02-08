@@ -1,3 +1,72 @@
+### Help
+`help [command]`  
+
+Send all commands in DM. Give a command as argument for more specific help send in current channel.
+
+### Ping 
+`ping | latency | delay `  
+
+Pings the bot to check latency.
+
+### Status
+`status | info`  
+
+Returns the bot's current status.
+
+### Uptime
+`uptime`  
+
+Uptime statistics from last month.
+
+### Servercount
+`servercount | servers | guilds | guildcount`  
+
+Returns the amount of servers that the bot is currently in.
+
+### Invite
+`invite`  
+
+Get an invite link to invite RuneClock to your servers.
+
+### Support
+`support | server`   
+
+Provides an invite link to the RuneClock support server.
+
+### Donate
+`patreon | donate`   
+
+Provides a link to the RuneClock Patreon page where you can donate to help support ongoing development on RuneClock.
+
+### Git
+`git | github`   
+
+Returns the link to the GitHub repository of this bot.
+
+### Online 
+`online [member] [type]`  
+
+Notify next time a user comes online.  
+Arguments:_ member (mention, id, name), (optional: int type [1-4])_  
+Type 1: (default) notify when status changes to online  
+Type 2: notify when status changes to anything but offline  
+Type 3: notify when status changes to idle or online (i.e. type 2 excluding dnd)  
+Type 4: notify when member goes offline  
+Type 1-3 also trigger when the member sends a message
+
+### Setnick
+`setnick | changenick | nick [userName]`  
+
+Changes the user's nickname.  
+Arguments: _nickname_  
+If no nickname is given, your nickname will be removed.  
+Constraints: _nickname must be a valid RSN_
+
+### Randomcolour
+`randomcolour | randomcolor `  
+
+Generates a random hex colour.
+
 ### Flipcoin
 `flipcoin | flip | coin | coinflip`  
   
