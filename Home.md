@@ -1,4 +1,4 @@
 Welcome to the RuneClock wiki!
 
-# Prefix
+## Prefix
 The default prefix is `-`. To change this, administrators can use the `-prefix` command.
