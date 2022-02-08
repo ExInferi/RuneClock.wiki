@@ -63,3 +63,9 @@ Supports: _channels, roles, members, emojis, messages, guild_.
 Create a poll in which users can vote by reacting.  
 Poll duration can vary from 1 hour to 1 week (168 hours).  
 Options must be separated by commas.  
+
+## Close
+`close [pollMsg_id]`  
+  
+Close set poll and show the results. 
+
